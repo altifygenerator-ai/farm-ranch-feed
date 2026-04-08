@@ -1,26 +1,98 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+/* -------------------- */
+/* Base */
+/* -------------------- */
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  font-family: var(--font-body), system-ui, sans-serif;
+  color: var(--site-text);
+  background-color: var(--site-bg);
+  background-image: var(--site-bg-image);
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+/* -------------------- */
+/* Typography */
+/* -------------------- */
+
+h1, h2, h3 {
+  font-family: var(--font-heading), serif;
+  letter-spacing: -0.02em;
+}
+
+p {
+  line-height: 1.6;
+}
+
+/* -------------------- */
+/* Layout (SAFE) */
+/* -------------------- */
+
+.container-shell {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+/* -------------------- */
+/* UI Elements (NO LAYOUT CONTROL) */
+/* -------------------- */
+
+.panel {
+  border-radius: 1.5rem;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.panel-strong {
+  border-radius: 1.5rem;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  background: var(--site-primary);
+  padding: 0.75rem 1.25rem;
+  font-weight: 600;
+}
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  border: 1px solid rgba(255,255,255,0.2);
+  padding: 0.75rem 1.25rem;
+}
+
+/* -------------------- */
+/* Helpers */
+/* -------------------- */
+
+.text-muted {
+  color: var(--site-muted);
+}
+
+.badge {
+  border-radius: 9999px;
+  padding: 0.25rem 0.6rem;
+  font-size: 0.75rem;
+  background: rgba(255,255,255,0.06);
+}
+
+/* REMOVE THIS IF YOU STILL HAVE IT */
+.grid-auto {
+  display: none;
 }
