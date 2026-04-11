@@ -8,7 +8,7 @@ export function CTA() {
       <div className="panel-strong overflow-hidden rounded-[2rem]">
         <div className="grid items-stretch lg:grid-cols-2">
           <div className="relative min-h-[280px]">
-            <img src="/images/cta.jpg" alt="Greenhouse and flowers" className="absolute inset-0 h-full w-full object-cover" />
+            <img src="/images/CTA.jpg" alt="Greenhouse and flowers" className="absolute inset-0 h-full w-full object-cover" />
             <div className="absolute inset-0 bg-black/55" />
           </div>
           <div className="p-8 md:p-12">

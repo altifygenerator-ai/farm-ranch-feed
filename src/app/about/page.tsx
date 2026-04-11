@@ -3,7 +3,7 @@ import { site } from "@/lib/site";
 
 export default function AboutPage() {
   return (
-    <section className="container-shell py-10">
+    <section className="container-shell mt-20 md:mt-28">
       <SectionHeading
         eyebrow={site.about.eyebrow}
         title={site.about.title}

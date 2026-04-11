@@ -4,8 +4,8 @@ import { site } from "@/lib/site";
 
 export function Hero() {
   return (
-    <section className="relative overflow-hidden">
-  <div className="container-shell py-12 md:py-20">
+   <section className="relative overflow-hidden pt-20 md:pt-24">
+  <div className="container-shell">
     <div className="panel overflow-hidden rounded-[2rem]">
       <div className="grid lg:grid-cols-2">
 

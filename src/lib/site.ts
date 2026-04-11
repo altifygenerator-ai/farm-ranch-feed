@@ -29,8 +29,8 @@ export const site = {
     tagline: "Your local stop for feed, plants, apparel, and animal care in Glenwood.",
     description:
       "Family owned and operated with three greenhouses, a wide selection of plants, livestock feed, garden supplies, clothing, and more.",
-    logo: "/images/logo.png",
-    backgroundImage: "/images/barn-bg.jpg",
+    logo: "/images/logo.jpg",
+    backgroundImage: "/images/hero/barn.jpg",
   },
   theme: {
     bgColor: "#0b0a08",
@@ -76,13 +76,13 @@ export const site = {
         type: "categories",
         eyebrow: "Shop by category",
         title: "Everything from greenhouse plants to feed and workwear.",
-        description: "A clean way to jump to the main parts of the store without digging around.",
+        description: "Find what you need with easy navigation to seasonal plants, feed, garden supplies, and ranch essentials.",
       },
       {
         type: "products",
         eyebrow: "Featured products",
-        title: "A few items to showcase the store.",
-        description: "These can later connect directly to a backend, inventory, or checkout flow.",
+        title: "Some of our favorite picks for plants, feed, and ranch supplies.",
+        description: "Highlights from the greenhouse, feed section, and ranch supplies",
         limit: 6,
       },
       {
@@ -104,7 +104,7 @@ export const site = {
           {
             title: "Built to grow",
             description:
-              "The product system is ready for e-commerce later without needing a rebuild.",
+              "Giving your farm or ranch a local stop for feed, plants, and supplies with room to grow into e-commerce or inventory management later on.",
           },
         ],
       },
@@ -115,7 +115,7 @@ export const site = {
     eyebrow: "About",
     title: "A local store with greenhouse color and ranch-ready essentials.",
     description:
-      "This page can tell the family story, greenhouse story, and community angle in a clean way.",
+      "From hometown roots to a focus on seasonal plants and practical products, Farm and Ranch Feed is built to be a local favorite for everything from greenhouse color to feed and ranch supplies.",
     paragraphs: [
       "Farm and Ranch Feed is built around the kind of store people actually use: greenhouse plants, feed, clothing, garden supplies, and useful animal care items all under one roof.",
       "The site can spotlight seasonal inventory without needing a full cart system on day one, and later the same product structure can connect to inventory, checkout, or online ordering.",
@@ -125,7 +125,7 @@ export const site = {
       "Built for local pickup and call-to-order",
       "Ready for future e-commerce or admin controls",
     ],
-    image: "/images/about.jpg",
+    image: "/images/storefront2.jpg",
   },
   gallery: {
     eyebrow: "Gallery",

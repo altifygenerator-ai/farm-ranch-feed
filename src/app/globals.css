@@ -47,9 +47,9 @@ p {
 /* -------------------- */
 
 .panel {
-  border-radius: 1.5rem;
-  background: rgba(255, 255, 255, 0.04);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(6px);
 }
 
 .panel-strong {
@@ -92,7 +92,3 @@ p {
   background: rgba(255,255,255,0.06);
 }
 
-/* REMOVE THIS IF YOU STILL HAVE IT */
-.grid-auto {
-  display: none;
-}
